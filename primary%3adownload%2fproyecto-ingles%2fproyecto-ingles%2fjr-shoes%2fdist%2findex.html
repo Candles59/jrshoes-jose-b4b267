@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>JR SHOES</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  JR SHOES<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Designer Sneakers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">Designer Sneakers</div>
+  <div class="cart-btn" onclick="toggleCart()">
+    🛒 (<span id="cart-count">0</span>)
+  </div>
+</nav>
+
+<header class="header">
+  <div class="header-content">
+    <span class="category">NEW MEN</span>
+    <h1>JR SHOES</h1>
+  </div>
+</header>
+
+<section class="products">
+
+  <div class="card">
+    <div class="product-img gucci"></div>
+    <h2>Gucci 1977</h2>
+    <p>$500 USD</p>
+    <button onclick="addToCart('Gucci 1977', 500, gucciImg)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <div class="product-img burberry"></div>
+    <h2>Burberry Vintage</h2>
+    <p>$499 USD</p>
+    <button onclick="addToCart('Burberry Vintage', 499, burberryImg)">Add to Cart</button>
+  </div>
+
+</section>
+
+<div class="cart-panel" id="cartPanel">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total: $<span id="total">0</span></h3>
+  <button onclick="toggleCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

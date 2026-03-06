@@ -1,0 +1,148 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+  background:#111;
+  color:white;
+}
+
+.logo{
+  font-weight:bold;
+  font-size:20px;
+}
+
+.cart-btn{
+  cursor:pointer;
+}
+
+/* HEADER */
+.header{
+  height:320px;
+  background:url("https://i.postimg.cc/Tws65JcP/b8f8b6bbb8e845fc2265aacb4ffdf908-2.jpg") center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  color:white;
+}
+
+.header::before{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.4);
+}
+
+.header-content{
+  position:relative;
+  text-align:center;
+}
+
+.category{
+  font-size:13px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  opacity:0.8;
+}
+
+.header h1{
+  font-size:42px;
+  margin-top:10px;
+}
+
+/* PRODUCTS */
+.products{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:60px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:250px;
+  border-radius:12px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+  text-align:center;
+  padding-bottom:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.product-img{
+  height:220px;
+  background-size:cover;
+  background-position:center;
+  border-top-left-radius:12px;
+  border-top-right-radius:12px;
+}
+
+.gucci{
+  background-image:url("https://i.postimg.cc/kgsm9mLg/IMG-20260225-140829-144.jpg");
+}
+
+.burberry{
+  background-image:url("https://i.postimg.cc/3wzbQfrR/IMG-20260225-141058-673-3.jpg");
+}
+
+button{
+  margin-top:15px;
+  padding:10px 20px;
+  background:#111;
+  color:white;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#333;
+}
+
+/* CART */
+.cart-panel{
+  position:fixed;
+  right:-350px;
+  top:0;
+  width:300px;
+  height:100%;
+  background:white;
+  padding:20px;
+  transition:0.4s;
+  overflow:auto;
+  box-shadow:-5px 0 20px rgba(0,0,0,0.2);
+}
+
+.cart-panel.active{
+  right:0;
+}
+
+.cart-item{
+  display:flex;
+  align-items:center;
+  margin-bottom:15px;
+}
+
+.cart-item img{
+  width:50px;
+  height:50px;
+  object-fit:cover;
+  margin-right:10px;
+}
